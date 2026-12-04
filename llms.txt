@@ -1,0 +1,30 @@
+# CalmZen Explained
+
+> Plain-English explainer about CalmZen, a nerve support dietary supplement from Empzen. Independent and affiliate-supported; not run by Empzen or any seller. Facts checked 4 December 2026.
+
+## Key facts
+- One capsule a day with water, ideally with a meal; 30 capsules per bottle.
+- No allergen line on the label.
+- Bought online from Empzen's website.
+- Refunds: 180 days from purchase, every bottle returned, buyer pays postage.
+- We found no study testing this exact capsule.
+- Empzen's videos include AI-generated performers, the company says.
+- Label lines (per serving): Magnesium (as Magnesium Glycinate) 80 mg (19% DV); Alpha Lipoic Acid Part of 575 mg proprietary blend; Butcher's Broom (Ruscus aculeatus) Root Extract Part of 575 mg proprietary blend; L-Carnitine Part of 575 mg proprietary blend; Turmeric (Curcuma longa) Rhizome Extract, 95% Curcuminoids Part of 575 mg proprietary blend; Coenzyme Q10 (as Ubiquinone) Part of 575 mg proprietary blend
+- Prices per order page: One Bottle $69/bottle, total $69 ($9.99 shipping on this one), Six Bottles $47/bottle, total $282 (Free US shipping + all 3 free guides), Three Bottles $59/bottle, total $177 (Free US shipping + 2 free guides)
+- Seller guarantee: 180 days (seller terms apply)
+- Sold through the official website; BuyGoods is the retailer
+
+## Main pages
+- [Home](https://calmzen-en.vercel.app/): overview and product information
+- [Benefits](https://calmzen-en.vercel.app/#benefits)
+- [How It Works](https://calmzen-en.vercel.app/#how-it-works)
+- [Ingredients](https://calmzen-en.vercel.app/#ingredients)
+- [Pricing](https://calmzen-en.vercel.app/#pricing)
+- [FAQ](https://calmzen-en.vercel.app/#faqs)
+- [Sources](https://calmzen-en.vercel.app/#sources): educational resources
+- [Privacy Policy](https://calmzen-en.vercel.app/privacy-policy/)
+- [Terms of Use](https://calmzen-en.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://calmzen-en.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://calmzen-en.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://calmzen-en.vercel.app/shipping-policy/)
+- [Refund Policy](https://calmzen-en.vercel.app/refund-policy/)
